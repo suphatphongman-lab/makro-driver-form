@@ -1,0 +1,1613 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ระเบียบข้อบังคับการปฏิบัติงานผู้รับเหมา CP AXTRA (MAKRO) | ALL NOW LOGISTICS</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Prompt & Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Prompt', 'Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        navy: {
+                            800: '#0a2540',
+                            900: '#051626',
+                        },
+                        makro: {
+                            500: '#e11d48',
+                            600: '#be123c',
+                            700: '#9f1239',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Prompt', 'Inter', sans-serif;
+            background-color: #f8fafc;
+        }
+        #signature-pad {
+            touch-action: none;
+            cursor: crosshair;
+        }
+        ::-webkit-scrollbar {
+            width: 6px;
+            height: 6px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #f1f5f9;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #cbd5e1;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #94a3b8;
+        }
+        /* Print Styles for Audit Certificate */
+        @media print {
+            body * {
+                visibility: hidden;
+            }
+            #print-area, #print-area * {
+                visibility: visible;
+            }
+            #print-area {
+                position: fixed;
+                left: 0;
+                top: 0;
+                width: 100%;
+                background: white;
+                padding: 20px;
+                box-shadow: none !important;
+            }
+            .no-print {
+                display: none !important;
+            }
+        }
+    </style>
+</head>
+<body class="text-slate-800 antialiased min-h-screen flex flex-col">
+
+    <!-- Header / Navbar (CP AXTRA Makro & ALL NOW LOGISTICS Theme) -->
+    <header class="bg-gradient-to-r from-[#051626] via-[#0a2540] to-[#051626] text-white shadow-xl sticky top-0 z-30 border-b-4 border-[#be123c]">
+        <div class="max-w-6xl mx-auto px-4 py-4">
+            <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-4">
+                <!-- Brand & Title -->
+                <div class="flex items-start sm:items-center gap-3.5">
+                    <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-xl bg-gradient-to-br from-[#e11d48] to-[#be123c] flex items-center justify-center shadow-lg shadow-rose-600/30 shrink-0 border border-white/20">
+                        <i class="fa-solid fa-truck-fast text-2xl text-white"></i>
+                    </div>
+                    <div>
+                        <div class="flex flex-wrap items-center gap-2 mb-1">
+                            <span class="bg-[#be123c] text-white text-[10px] sm:text-xs font-bold px-2 py-0.5 rounded tracking-wider uppercase">CP AXTRA (MAKRO)</span>
+                            <span class="text-slate-400 text-xs">|</span>
+                            <span class="bg-blue-700 text-white text-[10px] sm:text-xs font-bold px-2 py-0.5 rounded tracking-wider uppercase">ALL NOW LOGISTICS</span>
+                        </div>
+                        <h1 class="text-base sm:text-lg md:text-xl font-bold tracking-wide leading-snug text-white">
+                            ระเบียบข้อบังคับการปฏิบัติงานผู้รับเหมา CP AXTRA (MAKRO) | ALL NOW LOGISTICS
+                        </h1>
+                        <p class="text-xs sm:text-sm text-blue-200 mt-0.5">
+                            แบบฟอร์มลงนามรับทราบกฎระเบียบความปลอดภัยสำหรับพนักงานขับรถ (พขร.)
+                        </p>
+                    </div>
+                </div>
+                
+                <!-- Navigation Tabs -->
+                <div class="flex bg-[#0f2942] p-1.5 rounded-xl border border-blue-800/80 self-start lg:self-auto w-full lg:w-auto shrink-0">
+                    <button id="tab-btn-form" onclick="switchTab('form')" class="flex-1 lg:flex-none px-4 py-2.5 rounded-lg text-xs sm:text-sm font-semibold transition-all duration-200 flex items-center justify-center gap-2 bg-[#be123c] text-white shadow-md">
+                        <i class="fa-solid fa-file-signature"></i>
+                        <span>แบบฟอร์มลงนาม พขร.</span>
+                    </button>
+                    <button id="tab-btn-history" onclick="switchTab('history')" class="flex-1 lg:flex-none px-4 py-2.5 rounded-lg text-xs sm:text-sm font-semibold transition-all duration-200 flex items-center justify-center gap-2 text-slate-300 hover:text-white">
+                        <i class="fa-solid fa-clock-rotate-left"></i>
+                        <span>ตรวจสอบประวัติย้อนหลัง</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Linked Account Profile Bar -->
+            <div class="mt-3 pt-3 border-t border-blue-900/80 flex flex-wrap items-center justify-between gap-2 text-xs">
+                <div class="flex items-center gap-2.5">
+                    <div id="user-avatar-wrapper" class="relative">
+                        <img id="user-avatar" src="https://placehold.co/40x40/1e3a8a/ffffff?text=U" alt="Profile" class="w-8 h-8 rounded-full border-2 border-emerald-400 object-cover bg-slate-800">
+                        <span id="user-status-dot" class="w-2.5 h-2.5 rounded-full bg-amber-400 border border-slate-900 absolute bottom-0 right-0" title="กำลังเชื่อมต่อบัญชี..."></span>
+                    </div>
+                    <div>
+                        <div class="flex items-center gap-1.5 flex-wrap">
+                            <span class="text-blue-200">บัญชีผู้บันทึก:</span>
+                            <span id="user-display-name" class="font-bold text-white">กำลังเชื่อมต่อบัญชี...</span>
+                            <span id="user-badge" class="bg-blue-900/90 text-blue-200 border border-blue-700/60 px-2 py-0.5 rounded text-[10px]">กำลังตรวจสอบ</span>
+                        </div>
+                        <p id="user-email-uid" class="text-[11px] text-slate-300 font-mono">กำลังโหลดข้อมูลบัญชี...</p>
+                    </div>
+                </div>
+                <div class="flex items-center gap-2">
+                    <button type="button" onclick="openAccountModal()" class="px-3 py-1.5 bg-[#0f2942] hover:bg-blue-800 text-blue-100 rounded-lg border border-blue-700/70 transition flex items-center gap-1.5">
+                        <i class="fa-solid fa-user-gear"></i>
+                        <span>จัดการ / เชื่อมโยงบัญชี</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-grow max-w-6xl w-full mx-auto px-4 py-6 sm:py-8">
+
+        <!-- ========================================== -->
+        <!-- TAB 1: DRIVER ACKNOWLEDGMENT FORM          -->
+        <!-- ========================================== -->
+        <section id="view-form" class="space-y-6">
+            
+            <form id="acknowledgment-form" class="space-y-6">
+                
+                <!-- ส่วนที่ 1: ข้อมูลพนักงานขับรถและบริษัทขนส่ง -->
+                <div class="bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden">
+                    <div class="bg-[#0a2540] text-white px-5 py-3.5 flex items-center gap-3">
+                        <span class="w-7 h-7 rounded-lg bg-[#be123c] text-white text-sm font-bold flex items-center justify-center shrink-0">1</span>
+                        <h2 class="font-bold text-base sm:text-lg">ส่วนที่ 1: ข้อมูลพนักงานขับรถและบริษัทขนส่ง</h2>
+                    </div>
+                    <div class="p-5 sm:p-6 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+                        <!-- ชื่อ-นามสกุล พขร. -->
+                        <div>
+                            <label for="driverName" class="block text-sm font-medium text-slate-700 mb-1.5">ชื่อ - นามสกุล พขร. <span class="text-red-600">*</span></label>
+                            <div class="relative">
+                                <span class="absolute inset-y-0 left-0 pl-3.5 flex items-center text-slate-400">
+                                    <i class="fa-solid fa-user"></i>
+                                </span>
+                                <input type="text" id="driverName" required placeholder="เช่น นายสมชาย ใจดี" class="w-full pl-10 pr-4 py-2.5 bg-slate-50 border border-slate-300 rounded-xl text-sm focus:bg-white focus:ring-2 focus:ring-[#0a2540] focus:border-[#0a2540] outline-none transition">
+                            </div>
+                        </div>
+
+                        <!-- รหัสพนักงาน / เลขบัตรประชาชน -->
+                        <div>
+                            <label for="employeeId" class="block text-sm font-medium text-slate-700 mb-1.5">รหัสพนักงาน / เลขบัตรประชาชน <span class="text-red-600">*</span></label>
+                            <div class="relative">
+                                <span class="absolute inset-y-0 left-0 pl-3.5 flex items-center text-slate-400">
+                                    <i class="fa-solid fa-id-card"></i>
+                                </span>
+                                <input type="text" id="employeeId" required placeholder="เช่น DRV-1045 หรือ เลข 13 หลัก" class="w-full pl-10 pr-4 py-2.5 bg-slate-50 border border-slate-300 rounded-xl text-sm uppercase focus:bg-white focus:ring-2 focus:ring-[#0a2540] focus:border-[#0a2540] outline-none transition">
+                            </div>
+                        </div>
+
+                        <!-- บริษัทผู้ประกอบการขนส่ง / สังกัด -->
+                        <div>
+                            <label for="companyName" class="block text-sm font-medium text-slate-700 mb-1.5">บริษัทผู้ประกอบการขนส่ง / สังกัด <span class="text-red-600">*</span></label>
+                            <div class="relative">
+                                <span class="absolute inset-y-0 left-0 pl-3.5 flex items-center text-slate-400">
+                                    <i class="fa-solid fa-building"></i>
+                                </span>
+                                <input type="text" id="companyName" required placeholder="เช่น บจก. ออลล์ นาว โลจิสติกส์" class="w-full pl-10 pr-4 py-2.5 bg-slate-50 border border-slate-300 rounded-xl text-sm focus:bg-white focus:ring-2 focus:ring-[#0a2540] focus:border-[#0a2540] outline-none transition">
+                            </div>
+                        </div>
+
+                        <!-- ทะเบียนรถ (หัวลาก / หางพ่วง หรือทะเบียนรถเดี่ยว) -->
+                        <div>
+                            <label for="licensePlate" class="block text-sm font-medium text-slate-700 mb-1.5">ทะเบียนรถ (หัวลาก / หางพ่วง / รถเดี่ยว) <span class="text-red-600">*</span></label>
+                            <div class="relative">
+                                <span class="absolute inset-y-0 left-0 pl-3.5 flex items-center text-slate-400">
+                                    <i class="fa-solid fa-truck"></i>
+                                </span>
+                                <input type="text" id="licensePlate" required placeholder="เช่น 70-1234 / 70-5678 กทม." class="w-full pl-10 pr-4 py-2.5 bg-slate-50 border border-slate-300 rounded-xl text-sm focus:bg-white focus:ring-2 focus:ring-[#0a2540] focus:border-[#0a2540] outline-none transition">
+                            </div>
+                        </div>
+
+                        <!-- ประเภทรถ -->
+                        <div>
+                            <label for="vehicleType" class="block text-sm font-medium text-slate-700 mb-1.5">ประเภทรถ <span class="text-red-600">*</span></label>
+                            <div class="relative">
+                                <span class="absolute inset-y-0 left-0 pl-3.5 flex items-center text-slate-400">
+                                    <i class="fa-solid fa-truck-moving"></i>
+                                </span>
+                                <select id="vehicleType" required class="w-full pl-10 pr-8 py-2.5 bg-slate-50 border border-slate-300 rounded-xl text-sm focus:bg-white focus:ring-2 focus:ring-[#0a2540] focus:border-[#0a2540] outline-none transition appearance-none">
+                                    <option value="" disabled selected>-- เลือกประเภทรถ --</option>
+                                    <option value="รถ 4 ล้อ (ตู้ทึบ/คอก)">รถ 4 ล้อ (ตู้ทึบ/คอก)</option>
+                                    <option value="รถ 6 ล้อ">รถ 6 ล้อ</option>
+                                    <option value="รถ 10 ล้อ">รถ 10 ล้อ</option>
+                                    <option value="รถเทรลเลอร์ / หัวลาก-หางพ่วง">รถเทรลเลอร์ / หัวลาก-หางพ่วง</option>
+                                    <option value="รถห้องเย็น (ควบคุมอุณหภูมิ)">รถห้องเย็น (ควบคุมอุณหภูมิ)</option>
+                                </select>
+                                <span class="absolute inset-y-0 right-0 pr-3.5 flex items-center text-slate-400 pointer-events-none">
+                                    <i class="fa-solid fa-chevron-down text-xs"></i>
+                                </span>
+                            </div>
+                        </div>
+
+                        <!-- เบอร์โทรศัพท์ติดต่อ -->
+                        <div>
+                            <label for="phone" class="block text-sm font-medium text-slate-700 mb-1.5">เบอร์โทรศัพท์ติดต่อ <span class="text-red-600">*</span></label>
+                            <div class="relative">
+                                <span class="absolute inset-y-0 left-0 pl-3.5 flex items-center text-slate-400">
+                                    <i class="fa-solid fa-phone"></i>
+                                </span>
+                                <input type="tel" id="phone" required placeholder="เช่น 081-234-5678" class="w-full pl-10 pr-4 py-2.5 bg-slate-50 border border-slate-300 rounded-xl text-sm focus:bg-white focus:ring-2 focus:ring-[#0a2540] focus:border-[#0a2540] outline-none transition">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ส่วนที่ 2: วัตถุประสงค์ ขอบเขต และภาพรวมบทลงโทษ -->
+                <div class="bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden">
+                    <div class="bg-[#0a2540] text-white px-5 py-3.5 flex items-center gap-3">
+                        <span class="w-7 h-7 rounded-lg bg-[#be123c] text-white text-sm font-bold flex items-center justify-center shrink-0">2</span>
+                        <h2 class="font-bold text-base sm:text-lg">ส่วนที่ 2: วัตถุประสงค์ ขอบเขต และภาพรวมระบบบทลงโทษ</h2>
+                    </div>
+                    <div class="p-5 sm:p-6 space-y-4">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                            <!-- วัตถุประสงค์และขอบเขต -->
+                            <div class="bg-blue-50/70 border border-blue-200 rounded-xl p-4 space-y-2.5">
+                                <h3 class="font-bold text-[#0a2540] text-sm sm:text-base flex items-center gap-2">
+                                    <i class="fa-solid fa-bullseye text-blue-700"></i>
+                                    <span>วัตถุประสงค์และขอบเขตการบังคับใช้</span>
+                                </h3>
+                                <p class="text-xs text-slate-600 font-medium">ใช้บังคับสำหรับพนักงานขับรถและผู้ประกอบการขนส่งทุกคนที่เกี่ยวข้องกับการขนส่งและการปฏิบัติงานในพื้นที่ของ CP Axtra (Makro)</p>
+                                <ul class="text-xs sm:text-sm text-slate-700 space-y-1.5 list-disc list-inside">
+                                    <li>เข้าใจกฎระเบียบและข้อบังคับของ CP Axtra (Makro)</li>
+                                    <li>ลดอุบัติเหตุจากการขนส่งและการปฏิบัติงาน</li>
+                                    <li>ป้องกันความเสียหายต่อสินค้า ทรัพย์สิน และภาพลักษณ์ของบริษัท</li>
+                                    <li>สร้างมาตรฐานการปฏิบัติงานร่วมกันระหว่าง All Now, CP Axtra (Makro) และผู้ประกอบการขนส่ง</li>
+                                </ul>
+                            </div>
+
+                            <!-- ระบบบทลงโทษและค่าปรับ -->
+                            <div class="bg-rose-50/70 border border-rose-200 rounded-xl p-4 space-y-3">
+                                <h3 class="font-bold text-[#be123c] text-sm sm:text-base flex items-center gap-2">
+                                    <i class="fa-solid fa-gavel text-[#be123c]"></i>
+                                    <span>ระบบบทลงโทษ (ตามระดับความรุนแรง)</span>
+                                </h3>
+                                <!-- Escalation Steps -->
+                                <div class="flex flex-wrap items-center gap-1.5 text-xs font-semibold">
+                                    <span class="bg-amber-100 text-amber-900 border border-amber-300 px-2.5 py-1 rounded-lg">1. ตักเตือนด้วยวาจา</span>
+                                    <i class="fa-solid fa-arrow-right text-slate-400"></i>
+                                    <span class="bg-orange-100 text-orange-900 border border-orange-300 px-2.5 py-1 rounded-lg">2. หนังสือเตือน</span>
+                                    <i class="fa-solid fa-arrow-right text-slate-400"></i>
+                                    <span class="bg-red-100 text-red-900 border border-red-300 px-2.5 py-1 rounded-lg">3. พักงาน 3 / 7 / 15 วัน หรือ 6 เดือน</span>
+                                    <i class="fa-solid fa-arrow-right text-slate-400"></i>
+                                    <span class="bg-[#be123c] text-white px-2.5 py-1 rounded-lg shadow-sm">4. Blacklist (ตัดสิทธิ์การปฏิบัติงาน)</span>
+                                </div>
+                                <!-- Makro Penalty Box -->
+                                <div class="bg-white border border-rose-300 rounded-lg p-3 text-xs sm:text-sm text-slate-800">
+                                    <p class="font-bold text-[#be123c] flex items-center gap-1.5">
+                                        <i class="fa-solid fa-triangle-exclamation"></i>
+                                        <span>ค่าปรับสำหรับผู้ประกอบการ Makro:</span>
+                                    </p>
+                                    <p class="mt-1 text-slate-700">
+                                        ปรับสูงสุด <strong class="text-[#be123c] underline">5,000 บาท/ครั้ง</strong> และต้องรับผิดชอบค่าใช้จ่ายที่เกี่ยวข้องทั้งหมด (เช่น ค่าปรับทางกฎหมาย, ค่าเสียหายของสินค้า ถ้ามี)
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ส่วนที่ 3: เนื้อหากฎระเบียบทั้ง 6 หมวด 54 ข้อ -->
+                <div class="bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden">
+                    <div class="bg-[#0a2540] text-white px-5 py-3.5 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2.5">
+                        <div class="flex items-center gap-3">
+                            <span class="w-7 h-7 rounded-lg bg-[#be123c] text-white text-sm font-bold flex items-center justify-center shrink-0">3</span>
+                            <div>
+                                <h2 class="font-bold text-base sm:text-lg">ส่วนที่ 3: กฎระเบียบข้อบังคับทั้ง 6 หมวด (รวม 54 ข้อ)</h2>
+                                <p class="text-xs text-blue-200">กดที่หัวข้อแต่ละหมวดเพื่อเปิดอ่านรายละเอียดครบทุกข้อ และติ๊กยืนยันรับทราบ</p>
+                            </div>
+                        </div>
+                        <button type="button" id="btn-check-all" onclick="toggleAllCategories()" class="text-xs sm:text-sm font-semibold text-white bg-[#be123c] hover:bg-[#9f1239] px-3.5 py-2 rounded-xl shadow transition self-start sm:self-auto flex items-center gap-2 shrink-0">
+                            <i class="fa-solid fa-check-double"></i>
+                            <span>ติ๊กรับทราบครบทั้ง 6 หมวด</span>
+                        </button>
+                    </div>
+                    
+                    <div class="p-5 sm:p-6 space-y-3" id="categories-container">
+                        <!-- Accordion Categories injected by JS -->
+                    </div>
+                </div>
+
+                <!-- ส่วนที่ 4: คำรับรองและการลงลายมือชื่อ (Signature Pad) -->
+                <div class="bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden">
+                    <div class="bg-[#0a2540] text-white px-5 py-3.5 flex items-center justify-between">
+                        <div class="flex items-center gap-3">
+                            <span class="w-7 h-7 rounded-lg bg-[#be123c] text-white text-sm font-bold flex items-center justify-center shrink-0">4</span>
+                            <h2 class="font-bold text-base sm:text-lg">ส่วนที่ 4: คำรับรองและการลงลายมือชื่อ (Signature)</h2>
+                        </div>
+                        <button type="button" onclick="clearSignature()" class="text-xs sm:text-sm text-white bg-slate-700 hover:bg-slate-600 px-3 py-1.5 rounded-lg transition flex items-center gap-1.5">
+                            <i class="fa-solid fa-eraser"></i>
+                            <span>ล้างลายเซ็น</span>
+                        </button>
+                    </div>
+                    <div class="p-5 sm:p-6 space-y-4">
+                        <div class="bg-slate-50 border-l-4 border-[#0a2540] p-4 rounded-r-xl text-sm text-slate-800 leading-relaxed font-medium">
+                            "ข้าพเจ้าได้อ่านและเข้าใจระเบียบข้อบังคับการปฏิบัติงานผู้รับเหมา CP AXTRA (Makro) | ALL NOW LOGISTICS ทั้ง 6 หมวด 54 ข้อ รวมถึงระบบบทลงโทษและค่าปรับเป็นอย่างดีแล้ว และยินยอมปฏิบัติตามอย่างเคร่งครัด"
+                        </div>
+
+                        <!-- Recorder Info Banner -->
+                        <div class="bg-blue-50/70 border border-blue-200 rounded-xl px-4 py-2.5 flex flex-wrap items-center justify-between gap-2 text-xs text-slate-700">
+                            <div class="flex items-center gap-2">
+                                <i class="fa-solid fa-link text-blue-700"></i>
+                                <span>บันทึกข้อมูลผ่านบัญชี: <strong id="form-recorder-name" class="text-[#0a2540]">กำลังโหลด...</strong> (<span id="form-recorder-email" class="font-mono text-slate-600">-</span>)</span>
+                            </div>
+                            <button type="button" onclick="openAccountModal()" class="text-blue-700 hover:underline font-semibold">แก้ไขชื่อ/สลับบัญชี</button>
+                        </div>
+                        
+                        <div>
+                            <label class="block text-xs sm:text-sm font-semibold text-slate-700 mb-2">ลงลายมือชื่อพนักงานขับรถ (พขร.) <span class="text-red-600">*</span></label>
+                            <div class="relative w-full h-48 sm:h-56 bg-slate-50 border-2 border-dashed border-slate-300 hover:border-[#0a2540] transition rounded-xl overflow-hidden" id="signature-container">
+                                <canvas id="signature-pad" class="w-full h-full block"></canvas>
+                                <div id="signature-placeholder" class="absolute inset-0 flex flex-col items-center justify-center pointer-events-none text-slate-400">
+                                    <i class="fa-solid fa-signature text-3xl mb-1 opacity-50"></i>
+                                    <span class="text-xs sm:text-sm">ใช้นิ้วหรือเมาส์เซ็นชื่อในกรอบนี้</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Submit Button -->
+                <div class="pt-2 pb-6">
+                    <button type="submit" id="btn-submit" class="w-full py-4 px-6 bg-gradient-to-r from-[#0a2540] via-[#133b63] to-[#0a2540] hover:from-[#be123c] hover:to-[#9f1239] text-white font-bold text-base sm:text-lg rounded-2xl shadow-lg transition-all duration-300 transform active:scale-[0.99] flex items-center justify-center gap-2.5">
+                        <i class="fa-solid fa-file-circle-check text-xl"></i>
+                        <span>ยืนยันการลงนามรับทราบกฎระเบียบ</span>
+                    </button>
+                </div>
+
+            </form>
+        </section>
+
+        <!-- ========================================== -->
+        <!-- TAB 2: HISTORY & AUDIT LOG                 -->
+        <!-- ========================================== -->
+        <section id="view-history" class="hidden space-y-6">
+            
+            <!-- Stats Cards -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+                <div class="bg-white p-5 rounded-2xl shadow-sm border border-slate-200 flex items-center gap-4">
+                    <div class="w-12 h-12 rounded-xl bg-blue-100 text-[#0a2540] flex items-center justify-center text-xl shrink-0">
+                        <i class="fa-solid fa-users-viewfinder"></i>
+                    </div>
+                    <div>
+                        <p class="text-xs text-slate-500 font-medium">จำนวนผู้ลงนามทั้งหมด</p>
+                        <p class="text-2xl font-bold text-[#0a2540]" id="stat-total">0 <span class="text-xs font-normal text-slate-500">คน</span></p>
+                    </div>
+                </div>
+
+                <div class="bg-white p-5 rounded-2xl shadow-sm border border-slate-200 flex items-center gap-4">
+                    <div class="w-12 h-12 rounded-xl bg-rose-100 text-[#be123c] flex items-center justify-center text-xl shrink-0">
+                        <i class="fa-solid fa-calendar-check"></i>
+                    </div>
+                    <div>
+                        <p class="text-xs text-slate-500 font-medium">ลงนามวันนี้</p>
+                        <p class="text-2xl font-bold text-[#be123c]" id="stat-today">0 <span class="text-xs font-normal text-slate-500">คน</span></p>
+                    </div>
+                </div>
+
+                <div class="bg-white p-5 rounded-2xl shadow-sm border border-slate-200 flex items-center gap-4">
+                    <div class="w-12 h-12 rounded-xl bg-indigo-100 text-indigo-800 flex items-center justify-center text-xl shrink-0">
+                        <i class="fa-solid fa-building-shield"></i>
+                    </div>
+                    <div>
+                        <p class="text-xs text-slate-500 font-medium">บริษัทขนส่ง / ผู้รับเหมา</p>
+                        <p class="text-2xl font-bold text-indigo-900" id="stat-companies">0 <span class="text-xs font-normal text-slate-500">บริษัท</span></p>
+                    </div>
+                </div>
+
+                <div class="bg-white p-5 rounded-2xl shadow-sm border border-slate-200 flex items-center justify-center">
+                    <button onclick="exportToCSV()" class="w-full h-full py-3 px-4 bg-emerald-600 hover:bg-emerald-700 text-white font-semibold rounded-xl shadow-sm transition flex items-center justify-center gap-2 text-sm">
+                        <i class="fa-solid fa-file-excel text-lg"></i>
+                        <span>Export CSV (Excel)</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Filter & Search Bar -->
+            <div class="bg-white p-4 sm:p-5 rounded-2xl shadow-sm border border-slate-200 space-y-3">
+                <div class="grid grid-cols-1 md:grid-cols-12 gap-3 items-end">
+                    <!-- Search Input -->
+                    <div class="md:col-span-5">
+                        <label class="block text-xs font-medium text-slate-600 mb-1">ค้นหาข้อมูล พขร. / บริษัท / ทะเบียนรถ / บัญชีผู้บันทึก</label>
+                        <div class="relative">
+                            <span class="absolute inset-y-0 left-0 pl-3.5 flex items-center text-slate-400">
+                                <i class="fa-solid fa-magnifying-glass"></i>
+                            </span>
+                            <input type="text" id="search-input" oninput="filterRecords()" placeholder="ชื่อ พขร., รหัสพนักงาน, บริษัท, ทะเบียนรถ, ผู้บันทึก..." class="w-full pl-10 pr-4 py-2.5 bg-slate-50 border border-slate-300 rounded-xl text-sm focus:bg-white focus:ring-2 focus:ring-[#0a2540] outline-none transition">
+                        </div>
+                    </div>
+
+                    <!-- Date From -->
+                    <div class="md:col-span-2.5 sm:col-span-6 md:col-span-3">
+                        <label class="block text-xs font-medium text-slate-600 mb-1">ตั้งแต่วันที่</label>
+                        <input type="date" id="date-from" onchange="filterRecords()" class="w-full px-3 py-2.5 bg-slate-50 border border-slate-300 rounded-xl text-sm text-slate-700 focus:bg-white focus:ring-2 focus:ring-[#0a2540] outline-none transition">
+                    </div>
+
+                    <!-- Date To -->
+                    <div class="md:col-span-2.5 sm:col-span-6 md:col-span-2">
+                        <label class="block text-xs font-medium text-slate-600 mb-1">ถึงวันที่</label>
+                        <input type="date" id="date-to" onchange="filterRecords()" class="w-full px-3 py-2.5 bg-slate-50 border border-slate-300 rounded-xl text-sm text-slate-700 focus:bg-white focus:ring-2 focus:ring-[#0a2540] outline-none transition">
+                    </div>
+
+                    <!-- Reset Filter Button -->
+                    <div class="md:col-span-2">
+                        <button onclick="resetFilters()" class="w-full py-2.5 px-3 bg-slate-100 hover:bg-slate-200 text-slate-700 font-medium rounded-xl text-sm transition flex items-center justify-center gap-1.5 border border-slate-300">
+                            <i class="fa-solid fa-rotate-right"></i>
+                            <span>ล้างตัวกรอง</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Records List / Table -->
+            <div class="bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden">
+                <div class="px-5 py-4 border-b border-slate-200 flex items-center justify-between bg-slate-50">
+                    <h3 class="font-bold text-[#0a2540] flex items-center gap-2 text-sm sm:text-base">
+                        <i class="fa-solid fa-clipboard-check text-[#be123c]"></i>
+                        <span>ประวัติการลงนามรับทราบกฎระเบียบ (Audit Log)</span>
+                    </h3>
+                    <span id="filter-count" class="text-xs font-semibold bg-blue-100 text-[#0a2540] px-3 py-1 rounded-full">กำลังโหลด...</span>
+                </div>
+
+                <!-- Loading State -->
+                <div id="history-loading" class="p-10 text-center text-slate-500">
+                    <i class="fa-solid fa-circle-notch fa-spin text-3xl text-[#be123c] mb-3"></i>
+                    <p class="text-sm">กำลังดึงข้อมูลประวัติย้อนหลังจากระบบเรียลไทม์...</p>
+                </div>
+
+                <!-- Empty State -->
+                <div id="history-empty" class="hidden p-10 text-center text-slate-500">
+                    <div class="w-16 h-16 bg-slate-100 rounded-full flex items-center justify-center mx-auto mb-3 text-slate-400 text-2xl">
+                        <i class="fa-solid fa-folder-open"></i>
+                    </div>
+                    <p class="font-medium text-slate-700">ไม่พบข้อมูลที่ค้นหา</p>
+                    <p class="text-xs mt-1">ลองเปลี่ยนคำค้นหา หรือล้างตัวกรองวันที่เพื่อดูรายการทั้งหมด</p>
+                </div>
+
+                <!-- Desktop Table View -->
+                <div class="hidden lg:block overflow-x-auto" id="desktop-table-wrapper">
+                    <table class="w-full text-left border-collapse">
+                        <thead>
+                            <tr class="bg-slate-100 text-slate-700 text-xs uppercase tracking-wider border-b border-slate-200">
+                                <th class="py-3.5 px-4 font-semibold">วัน-เวลาที่ลงนาม</th>
+                                <th class="py-3.5 px-4 font-semibold">ชื่อ - นามสกุล พขร.</th>
+                                <th class="py-3.5 px-4 font-semibold">รหัส / เลขบัตร</th>
+                                <th class="py-3.5 px-4 font-semibold">บริษัทขนส่ง</th>
+                                <th class="py-3.5 px-4 font-semibold">ทะเบียนรถ / ประเภท</th>
+                                <th class="py-3.5 px-4 font-semibold">บัญชีผู้บันทึก</th>
+                                <th class="py-3.5 px-4 font-semibold text-center">หลักฐาน</th>
+                            </tr>
+                        </thead>
+                        <tbody id="history-table-body" class="divide-y divide-slate-200 text-sm">
+                            <!-- Rows injected by JS -->
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- Mobile / Tablet Card View -->
+                <div class="lg:hidden divide-y divide-slate-200" id="history-mobile-list">
+                    <!-- Cards injected by JS -->
+                </div>
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-[#051626] text-slate-400 py-4 text-center text-xs mt-auto border-t border-slate-800">
+        <p>© 2026 CP AXTRA (MAKRO) | ALL NOW LOGISTICS — ระบบลงนามรับทราบระเบียบข้อบังคับการปฏิบัติงานผู้รับเหมา</p>
+    </footer>
+
+    <!-- ========================================== -->
+    <!-- MODAL: AUDIT CERTIFICATE & PRINT VIEW      -->
+    <!-- ========================================== -->
+    <div id="detail-modal" class="fixed inset-0 z-50 hidden bg-slate-900/70 backdrop-blur-sm flex items-center justify-center p-3 sm:p-4">
+        <div class="bg-white rounded-2xl shadow-2xl max-w-2xl w-full overflow-hidden flex flex-col max-h-[92vh]">
+            <!-- Modal Top Bar (No Print) -->
+            <div class="bg-[#0a2540] text-white px-5 py-3.5 flex items-center justify-between no-print shrink-0">
+                <div class="flex items-center gap-2.5">
+                    <i class="fa-solid fa-file-shield text-[#e11d48] text-lg"></i>
+                    <h3 class="font-bold text-sm sm:text-base">หลักฐานการลงนามรับทราบกฎระเบียบ (ฉบับเต็ม)</h3>
+                </div>
+                <button onclick="closeDetailModal()" class="text-slate-300 hover:text-white w-8 h-8 rounded-lg flex items-center justify-center transition">
+                    <i class="fa-solid fa-xmark text-xl"></i>
+                </button>
+            </div>
+
+            <!-- Printable Document Content -->
+            <div id="print-area" class="p-6 sm:p-8 space-y-5 overflow-y-auto text-slate-800">
+                <!-- Document Header -->
+                <div class="border-b-2 border-[#0a2540] pb-4 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2">
+                    <div>
+                        <div class="flex items-center gap-2 mb-1">
+                            <span class="bg-[#be123c] text-white text-xs font-bold px-2 py-0.5 rounded">CP AXTRA (MAKRO)</span>
+                            <span class="bg-[#0a2540] text-white text-xs font-bold px-2 py-0.5 rounded">ALL NOW LOGISTICS</span>
+                        </div>
+                        <h2 class="text-lg sm:text-xl font-bold text-[#0a2540]">หนังสือรับทราบระเบียบข้อบังคับการปฏิบัติงานผู้รับเหมา</h2>
+                        <p class="text-xs text-slate-500">Contractor Safety & Operational Discipline Acknowledgment Certificate</p>
+                    </div>
+                    <div class="text-left sm:text-right text-xs text-slate-600 bg-slate-50 p-2.5 rounded-lg border border-slate-200">
+                        <p class="font-semibold text-slate-800">วันที่-เวลาที่ลงนาม:</p>
+                        <p id="modal-timestamp" class="text-[#be123c] font-bold mt-0.5">-</p>
+                        <p class="text-[10px] text-slate-400 mt-0.5">Ref ID: <span id="modal-refid">-</span></p>
+                    </div>
+                </div>
+
+                <!-- Driver Info Grid -->
+                <div>
+                    <h4 class="text-xs font-bold uppercase tracking-wider text-slate-500 mb-2">ข้อมูลพนักงานขับรถและยานพาหนะ</h4>
+                    <div class="grid grid-cols-2 sm:grid-cols-3 gap-3 text-sm bg-slate-50 p-4 rounded-xl border border-slate-200">
+                        <div>
+                            <p class="text-xs text-slate-500">ชื่อ - นามสกุล พขร.</p>
+                            <p class="font-bold text-slate-900" id="modal-name">-</p>
+                        </div>
+                        <div>
+                            <p class="text-xs text-slate-500">รหัสพนักงาน / เลขบัตร</p>
+                            <p class="font-bold text-[#0a2540]" id="modal-empid">-</p>
+                        </div>
+                        <div>
+                            <p class="text-xs text-slate-500">เบอร์โทรศัพท์ติดต่อ</p>
+                            <p class="font-semibold text-slate-800" id="modal-phone">-</p>
+                        </div>
+                        <div class="col-span-2 sm:col-span-1">
+                            <p class="text-xs text-slate-500">บริษัทขนส่ง / สังกัด</p>
+                            <p class="font-bold text-slate-900" id="modal-company">-</p>
+                        </div>
+                        <div>
+                            <p class="text-xs text-slate-500">ทะเบียนรถ</p>
+                            <p class="font-bold text-slate-900" id="modal-plate">-</p>
+                        </div>
+                        <div>
+                            <p class="text-xs text-slate-500">ประเภทรถ</p>
+                            <p class="font-semibold text-slate-800" id="modal-vehicletype">-</p>
+                        </div>
+                        <div class="col-span-2 sm:col-span-3 pt-2 mt-1 border-t border-slate-200 flex flex-wrap items-center justify-between gap-2 text-xs">
+                            <span class="text-slate-500">ผู้บันทึก / บัญชีที่ทำรายการ:</span>
+                            <span class="font-bold text-[#0a2540]" id="modal-recorder">-</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Summary of Acknowledged Rules -->
+                <div>
+                    <h4 class="text-xs font-bold uppercase tracking-wider text-slate-500 mb-2">สรุปหมวดหมู่กฎระเบียบที่รับทราบ (ครบทั้ง 6 หมวด 54 ข้อ)</h4>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs">
+                        <div class="flex items-center gap-2 bg-emerald-50/70 border border-emerald-200 px-3 py-2 rounded-lg">
+                            <i class="fa-solid fa-circle-check text-emerald-600"></i>
+                            <span><strong>หมวดที่ 1:</strong> วินัยและพฤติกรรมต้องห้าม (ข้อ 1-9)</span>
+                        </div>
+                        <div class="flex items-center gap-2 bg-emerald-50/70 border border-emerald-200 px-3 py-2 rounded-lg">
+                            <i class="fa-solid fa-circle-check text-emerald-600"></i>
+                            <span><strong>หมวดที่ 2:</strong> ความปลอดภัยในการขับขี่ฯ (ข้อ 10-18)</span>
+                        </div>
+                        <div class="flex items-center gap-2 bg-emerald-50/70 border border-emerald-200 px-3 py-2 rounded-lg">
+                            <i class="fa-solid fa-circle-check text-emerald-600"></i>
+                            <span><strong>หมวดที่ 3:</strong> การใช้พื้นที่คลังสินค้าและสาขา (ข้อ 19-29)</span>
+                        </div>
+                        <div class="flex items-center gap-2 bg-emerald-50/70 border border-emerald-200 px-3 py-2 rounded-lg">
+                            <i class="fa-solid fa-circle-check text-emerald-600"></i>
+                            <span><strong>หมวดที่ 4:</strong> พฤติกรรมและความพร้อม พขร. (ข้อ 30-38)</span>
+                        </div>
+                        <div class="flex items-center gap-2 bg-emerald-50/70 border border-emerald-200 px-3 py-2 rounded-lg">
+                            <i class="fa-solid fa-circle-check text-emerald-600"></i>
+                            <span><strong>หมวดที่ 5:</strong> ความปลอดภัยในพื้นที่ปฏิบัติงาน (ข้อ 39-46)</span>
+                        </div>
+                        <div class="flex items-center gap-2 bg-emerald-50/70 border border-emerald-200 px-3 py-2 rounded-lg">
+                            <i class="fa-solid fa-circle-check text-emerald-600"></i>
+                            <span><strong>หมวดที่ 6:</strong> การขนถ่ายสินค้าและอุปกรณ์ (ข้อ 47-54)</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Declaration & Signature -->
+                <div class="border-t border-slate-200 pt-4 space-y-3">
+                    <p class="text-xs text-slate-700 leading-relaxed bg-slate-50 p-3 rounded-lg border border-slate-200">
+                        <strong>คำรับรอง:</strong> "ข้าพเจ้าได้อ่านและเข้าใจระเบียบข้อบังคับการปฏิบัติงานผู้รับเหมา CP AXTRA (Makro) | ALL NOW LOGISTICS ทั้ง 6 หมวด 54 ข้อ รวมถึงระบบบทลงโทษและค่าปรับเป็นอย่างดีแล้ว และยินยอมปฏิบัติตามอย่างเคร่งครัด"
+                    </p>
+                    <div class="flex flex-col items-center justify-center pt-2">
+                        <div class="border border-slate-300 rounded-xl bg-white px-6 py-2 flex items-center justify-center min-h-[120px] w-full max-w-xs">
+                            <img id="modal-signature-img" src="" alt="ลายเซ็นพนักงานขับรถ" class="max-h-28 object-contain">
+                        </div>
+                        <p class="text-xs font-semibold text-slate-800 mt-2">ลงชื่อ (<span id="modal-sign-name">-</span>)</p>
+                        <p class="text-[11px] text-slate-500">พนักงานขับรถผู้รับทราบกฎระเบียบ (Electronic Signature)</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Modal Footer (No Print) -->
+            <div class="bg-slate-100 px-5 py-3.5 border-t border-slate-200 flex flex-wrap items-center justify-end gap-2.5 no-print shrink-0">
+                <button onclick="window.print()" class="px-4 py-2 bg-[#be123c] hover:bg-[#9f1239] text-white text-sm font-semibold rounded-xl shadow-sm transition flex items-center gap-2">
+                    <i class="fa-solid fa-print"></i>
+                    <span>สั่งพิมพ์ / บันทึกเป็น PDF</span>
+                </button>
+                <button onclick="closeDetailModal()" class="px-5 py-2 bg-slate-700 hover:bg-slate-800 text-white text-sm font-medium rounded-xl transition">
+                    ปิดหน้าต่าง
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ========================================== -->
+    <!-- MODAL: ACCOUNT LINKING & AUTHENTICATION    -->
+    <!-- ========================================== -->
+    <div id="account-modal" class="fixed inset-0 z-50 hidden bg-slate-900/70 backdrop-blur-sm flex items-center justify-center p-4">
+        <div class="bg-white rounded-2xl shadow-2xl max-w-md w-full overflow-hidden">
+            <div class="bg-[#0a2540] text-white px-5 py-4 flex items-center justify-between">
+                <div class="flex items-center gap-2.5">
+                    <i class="fa-solid fa-id-badge text-[#e11d48] text-lg"></i>
+                    <h3 class="font-bold text-base">เชื่อมโยงบัญชีผู้ใช้งาน / เจ้าหน้าที่</h3>
+                </div>
+                <button onclick="closeAccountModal()" class="text-slate-300 hover:text-white w-8 h-8 rounded-lg flex items-center justify-center transition">
+                    <i class="fa-solid fa-xmark text-lg"></i>
+                </button>
+            </div>
+
+            <div class="p-5 sm:p-6 space-y-5">
+                <!-- Current Linked Info -->
+                <div class="bg-slate-50 border border-slate-200 rounded-xl p-3.5 flex items-center gap-3">
+                    <img id="modal-acc-avatar" src="https://placehold.co/48x48/1e3a8a/ffffff?text=U" alt="Avatar" class="w-12 h-12 rounded-full border-2 border-[#0a2540] object-cover">
+                    <div class="overflow-hidden">
+                        <p class="text-xs text-slate-500">สถานะการเชื่อมต่อปัจจุบัน</p>
+                        <p id="modal-acc-name" class="font-bold text-slate-900 truncate">-</p>
+                        <p id="modal-acc-email" class="text-xs text-slate-600 font-mono truncate">-</p>
+                        <p class="text-[10px] text-slate-400 font-mono truncate mt-0.5">UID: <span id="modal-acc-uid">-</span></p>
+                    </div>
+                </div>
+
+                <!-- Google Sign-In Button -->
+                <div>
+                    <button type="button" onclick="linkWithGoogle()" class="w-full py-2.5 px-4 bg-white hover:bg-slate-50 text-slate-800 font-semibold text-sm rounded-xl border border-slate-300 shadow-sm transition flex items-center justify-center gap-2.5">
+                        <img src="https://www.gstatic.com/firebasejs/ui/2.0.0/images/auth/google.svg" alt="Google" class="w-5 h-5">
+                        <span>เข้าสู่ระบบ / เชื่อมโยงด้วยบัญชี Google</span>
+                    </button>
+                    <p class="text-[11px] text-slate-500 text-center mt-1.5">ดึงชื่อ อีเมล และรูปโปรไฟล์จากบัญชี Google ของคุณโดยอัตโนมัติ</p>
+                </div>
+
+                <div class="relative flex py-1 items-center">
+                    <div class="flex-grow border-t border-slate-200"></div>
+                    <span class="flex-shrink mx-3 text-xs text-slate-400">หรือระบุข้อมูลเจ้าหน้าที่ผู้บันทึกด้วยตนเอง</span>
+                    <div class="flex-grow border-t border-slate-200"></div>
+                </div>
+
+                <!-- Manual Profile Update Form -->
+                <form id="manual-profile-form" class="space-y-3">
+                    <div>
+                        <label class="block text-xs font-semibold text-slate-700 mb-1">ชื่อ - นามสกุล เจ้าหน้าที่ / ผู้บันทึก <span class="text-red-600">*</span></label>
+                        <input type="text" id="input-staff-name" required placeholder="เช่น นางสาวกานดา ฝ่ายความปลอดภัย" class="w-full px-3.5 py-2 bg-slate-50 border border-slate-300 rounded-xl text-sm focus:bg-white focus:ring-2 focus:ring-[#0a2540] outline-none">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-semibold text-slate-700 mb-1">อีเมลติดต่อ / รหัสเจ้าหน้าที่</label>
+                        <input type="text" id="input-staff-email" placeholder="เช่น kanda.s@allnowlogistics.com" class="w-full px-3.5 py-2 bg-slate-50 border border-slate-300 rounded-xl text-sm focus:bg-white focus:ring-2 focus:ring-[#0a2540] outline-none">
+                    </div>
+                    <button type="submit" class="w-full py-2.5 px-4 bg-[#0a2540] hover:bg-[#be123c] text-white font-semibold text-sm rounded-xl shadow transition">
+                        บันทึกข้อมูลบัญชีผู้บันทึก
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- ========================================== -->
+    <!-- CUSTOM NOTIFICATION TOAST                  -->
+    <!-- ========================================== -->
+    <div id="toast-box" class="fixed bottom-5 right-5 z-50 transform translate-y-24 opacity-0 transition-all duration-300 pointer-events-none max-w-sm w-full px-4 sm:px-0">
+        <div class="bg-[#051626] text-white px-4 py-3.5 rounded-xl shadow-2xl flex items-center gap-3 border border-slate-700">
+            <i id="toast-icon" class="fa-solid fa-circle-check text-emerald-400 text-xl"></i>
+            <div class="text-sm">
+                <p id="toast-title" class="font-bold">แจ้งเตือน</p>
+                <p id="toast-message" class="text-slate-300 text-xs mt-0.5">ข้อความแจ้งเตือน</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- ========================================== -->
+    <!-- DATA & APPLICATION LOGIC                   -->
+    <!-- ========================================== -->
+    <script type="module">
+        import { initializeApp } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-app.js";
+        import { getAuth, signInAnonymously, signInWithCustomToken, onAuthStateChanged, GoogleAuthProvider, signInWithPopup, linkWithPopup, updateProfile } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-auth.js";
+        import { getFirestore, collection, addDoc, onSnapshot, doc, setDoc, getDoc } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js";
+
+        // ==========================================
+        // 54 SAFETY RULES DATA (6 CATEGORIES)
+        // ==========================================
+        const safetyCategories = [
+            {
+                id: 'cat-1',
+                number: 1,
+                title: 'หมวดที่ 1: ข้อบังคับด้านวินัยและพฤติกรรมต้องห้าม (ข้อ 1-9)',
+                badge: 'Zero Tolerance – การกระทำผิดร้ายแรง มีโทษ Blacklist ตั้งแต่ครั้งแรก',
+                badgeColor: 'bg-[#be123c] text-white',
+                rules: [
+                    '1. ห้ามดื่มแอลกอฮอล์หรือใช้สารเสพติดก่อนและขณะปฏิบัติงาน',
+                    '2. ห้ามสูบบุหรี่ในคลังสินค้าและพื้นที่สาขา ยกเว้นพื้นที่ที่กำหนด',
+                    '3. ขับรถโดยประมาทจนเกิดอุบัติเหตุร้ายแรงหรือมีผู้เสียชีวิต (Category 3)',
+                    '4. ห้ามพกพาสุรา ยาเสพติด อาวุธ หรือสิ่งเทียมอาวุธในพื้นที่ปฏิบัติงาน',
+                    '5. ห้ามทำร้าย ข่มขู่ ลูกค้าหรือเจ้าหน้าที่ รวมถึงทะเลาะวิวาท',
+                    '6. ห้ามขโมยสินค้า ทรัพย์สิน หรือทุจริตต่อลูกค้า',
+                    '7. ห้ามไม่เข้าด่านกักกันสัตว์หรือไม่เข้าชั่งน้ำหนักตามเอกสาร',
+                    '8. ห้ามละทิ้งงาน หน้าที่ หรือสินค้าในระหว่างปฏิบัติงาน',
+                    '9. ห้ามเจตนาไม่เปิดเครื่องทำอุณหภูมิ'
+                ]
+            },
+            {
+                id: 'cat-2',
+                number: 2,
+                title: 'หมวดที่ 2: ความปลอดภัยในการขับขี่และการปฏิบัติงาน (ข้อ 10-18)',
+                badge: 'Accident Prevention & Operational Discipline',
+                badgeColor: 'bg-blue-100 text-[#0a2540]',
+                rules: [
+                    '10. ความประมาทหรือไม่ปฏิบัติตามกฎหมาย จนเกิดอุบัติเหตุและมีผู้บาดเจ็บ (Category 2)',
+                    '11. ไม่ปฏิบัติตามกฎความปลอดภัย เช่น ขับเร็ว ไม่จอดพักตามกำหนด หรือจอดรถในที่ห้ามจอด',
+                    '12. เข้ารับสินค้าหรือจัดส่งล่าช้าโดยไม่แจ้งหน้างานล่วงหน้า',
+                    '13. รถขนส่งมีอุปกรณ์ประจำรถไม่ครบหรือไม่ถูกต้องตามมาตรฐาน',
+                    '14. ไม่วางหมอนหนุนล้อระหว่างโหลดสินค้า ตามข้อกำหนดของพื้นที่',
+                    '15. ไม่สวมใส่ PPE ตามข้อกำหนดของบริษัทผู้รับเหมา',
+                    '16. ไม่ดูแลความสะอาดและความเรียบร้อยของรถทั้งภายในและภายนอก',
+                    '17. ได้รับข้อร้องเรียนจากลูกค้าและ Store (ร้องเรียนครบ 3 ครั้ง มีโทษ Blacklist)',
+                    '18. เจตนาไม่แจ้งอุบัติเหตุหรือความเสียหายภายในระยะเวลาที่กำหนด'
+                ]
+            },
+            {
+                id: 'cat-3',
+                number: 3,
+                title: 'หมวดที่ 3: ระเบียบการใช้พื้นที่คลังสินค้าและสาขา (ข้อ 19-29)',
+                badge: 'Warehouse & Store Regulations',
+                badgeColor: 'bg-blue-100 text-[#0a2540]',
+                rules: [
+                    '19. ห้ามขับรถย้อนศรภายในคลังสินค้าและสาขา',
+                    '20. ห้ามนำสัตว์เลี้ยงโดยสารบนรถเข้าพื้นที่คลังสินค้าและสาขา',
+                    '21. ห้ามจอดข้างทาง หากฉุกเฉินต้องเปิดไฟฉุกเฉิน ตั้งกรวยสะท้อนแสง และแจ้งแผนกทรานสปอร์ต',
+                    '22. ห้ามกระทำการที่ส่งผลกระทบในทางไม่ดีต่อภาพลักษณ์บริษัทและลูกค้า',
+                    '23. ห้ามทำงานข้ามขั้นตอนการต่อ-การตัดตู้คอนเทนเนอร์ หรือทำให้ตู้คอนเทนเนอร์หลุดหรือร่วง',
+                    '24. ต้องดูแลผู้ได้รับบาดเจ็บหรือคู่กรณีตามความเหมาะสม',
+                    '25. ต้องให้ความร่วมมือในการสอบสวนอุบัติเหตุและมาตรการป้องกัน',
+                    '26. ห้ามซ่อมหรือดัดแปลงสภาพรถโดยไม่ได้รับอนุญาตจากลูกค้า',
+                    '27. ต้องมีใบอนุญาตขับขี่ตามกฎหมายและแสดงทุกครั้งที่เข้ารับงาน',
+                    '28. ห้ามนำบุคคลภายนอก เด็กอายุต่ำกว่า 15 ปี และสัตว์เลี้ยงเข้าคลังสินค้า สาขา หรือโดยสาร',
+                    '29. ห้ามยกเพลาหางพ่วงขึ้นทุกกรณี และห้ามยกเพลาหัวลากเมื่อบรรทุกสินค้าเต็มขาไปและรับสินค้าหนักขากลับ'
+                ]
+            },
+            {
+                id: 'cat-4',
+                number: 4,
+                title: 'หมวดที่ 4: พฤติกรรมการขับขี่และความพร้อมของพนักงาน (ข้อ 30-38)',
+                badge: 'Driver Safety & Fitness for Duty',
+                badgeColor: 'bg-blue-100 text-[#0a2540]',
+                rules: [
+                    '30. เมื่อพบเห็นหรือเกิดอุบัติเหตุจากการทำงาน ต้องแจ้งแผนกทรานสปอร์ตหรือเจ้าหน้าที่ความปลอดภัยทันที',
+                    '31. พนักงานขับรถต้องมีสภาพร่างกายพร้อมทำงานและพักผ่อนเพียงพอก่อนเดินทาง',
+                    '32. ห้ามใช้โทรศัพท์มือถือขณะขับรถ หากจำเป็นต้องจอดในจุดปลอดภัยหรือใช้อุปกรณ์เสริม',
+                    '33. พนักงานขับรถและผู้โดยสารต้องคาดเข็มขัดนิรภัยทุกครั้ง',
+                    '34. ต้องปฏิบัติตามเครื่องหมายจราจรอย่างเคร่งครัด',
+                    '35. ใช้ความเร็วไม่เกินที่กฎหมายกำหนด',
+                    '36. ห้ามใช้ความเร็วเกิน 10 กิโลเมตรต่อชั่วโมง ภายในคลังสินค้าและสาขา',
+                    '37. ห้ามนำรถออกนอกเส้นทางการขนส่งสินค้า',
+                    '38. ห้ามปัสสาวะภายในคลังสินค้าและสาขา ยกเว้นห้องสุขาที่จัดเตรียมไว้'
+                ]
+            },
+            {
+                id: 'cat-5',
+                number: 5,
+                title: 'หมวดที่ 5: ระเบียบความปลอดภัยภายในพื้นที่ปฏิบัติงาน (ข้อ 39-46)',
+                badge: 'Workplace Safety & Vehicle Inspection',
+                badgeColor: 'bg-blue-100 text-[#0a2540]',
+                rules: [
+                    '39. ห้ามก่อให้เกิดประกายไฟทุกชนิด',
+                    '40. ห้ามล้างรถและซ่อมบำรุงรถโดยไม่ได้รับอนุญาต',
+                    '41. ห้ามตากเสื้อผ้าภายในคลังสินค้าและสาขา',
+                    '42. ห้ามพักอาศัยใต้รถหรือใต้ตู้คอนเทนเนอร์',
+                    '43. ห้ามมีคนโบกท้ายรถ เดินผ่าน หรืออยู่ท้ายรถขณะรถถอย',
+                    '44. ห้ามเปิดตู้คอนเทนเนอร์ขณะวิ่งและขณะถอยเข้าประตูภายในคลังสินค้าและสาขา',
+                    '45. ห้ามทำงานข้ามขั้นตอนการปฏิบัติงานหรือทำงานนอกเหนือจากที่กำหนด',
+                    '46. ต้องตรวจสอบสภาพรถและอุปกรณ์ความปลอดภัยประจำรถตามมาตรฐาน All Now ก่อนส่งสินค้าทุกเที่ยว'
+                ]
+            },
+            {
+                id: 'cat-6',
+                number: 6,
+                title: 'หมวดที่ 6: ความปลอดภัยในการขนถ่ายสินค้าและการใช้อุปกรณ์ (ข้อ 47-54)',
+                badge: 'Loading, Unloading & Equipment Safety',
+                badgeColor: 'bg-blue-100 text-[#0a2540]',
+                rules: [
+                    '47. ต้องปฏิบัติตามขั้นตอนและวิธีการขนถ่ายสินค้าที่บริษัทกำหนดอย่างเคร่งครัด (WI/SOP)',
+                    '48. ต้องใช้อุปกรณ์ช่วยขนถ่ายสินค้า เช่น รถยก (Forklift) รถลาก หรืออุปกรณ์ที่กำหนดอย่างปลอดภัย',
+                    '49. ต้องจัดวางและยึดสินค้าบนรถให้มั่นคงปลอดภัย ไม่ให้เคลื่อนย้ายระหว่างการขนส่ง',
+                    '50. ห้ามยืนหรือเข้าใกล้บริเวณที่มีการยกหรือเคลื่อนย้ายสินค้าด้วยเครื่องจักร',
+                    '51. ต้องสวมใส่อุปกรณ์ป้องกันส่วนบุคคล (PPE) ตามข้อกำหนดตลอดเวลาที่ปฏิบัติงาน',
+                    '52. ห้ามใช้หรือขับขี่อุปกรณ์หรือเครื่องจักรที่ชำรุด เสียหาย หรือไม่ผ่านการตรวจสอบ',
+                    '53. ต้องดูแลพื้นที่ขนถ่ายสินค้าให้เป็นระเบียบ สะอาด และปราศจากสิ่งกีดขวาง',
+                    '54. ต้องปฏิบัติตามข้อกำหนดและคำแนะนำด้านความปลอดภัยในการใช้อุปกรณ์ทุกชนิดอย่างเคร่งครัด'
+                ]
+            }
+        ];
+
+        // Render Accordion Categories
+        function renderCategories() {
+            const container = document.getElementById('categories-container');
+            container.innerHTML = safetyCategories.map((cat, idx) => `
+                <div class="border border-slate-200 rounded-xl overflow-hidden bg-white transition-all">
+                    <!-- Category Header -->
+                    <div class="flex items-center justify-between p-3.5 sm:p-4 bg-slate-50 hover:bg-slate-100/80 transition gap-3">
+                        <div class="flex items-center gap-3 flex-grow cursor-pointer" onclick="toggleAccordion('${cat.id}')">
+                            <button type="button" id="icon-${cat.id}" class="w-7 h-7 rounded-lg bg-white border border-slate-300 text-slate-600 flex items-center justify-center shrink-0 transition-transform duration-200 ${idx === 0 ? 'rotate-180' : ''}">
+                                <i class="fa-solid fa-chevron-down text-xs"></i>
+                            </button>
+                            <div class="space-y-1">
+                                <span class="inline-block text-[10px] sm:text-xs font-semibold px-2 py-0.5 rounded ${cat.badgeColor}">
+                                    ${cat.badge}
+                                </span>
+                                <h3 class="font-bold text-slate-800 text-sm sm:text-base leading-snug">${cat.title}</h3>
+                            </div>
+                        </div>
+
+                        <!-- Category Acknowledge Checkbox -->
+                        <label class="flex items-center gap-2 bg-white px-3 py-2 rounded-lg border border-slate-300 hover:border-[#be123c] cursor-pointer shrink-0 select-none shadow-sm">
+                            <input type="checkbox" class="category-checkbox w-4 h-4 sm:w-5 sm:h-5 text-[#be123c] rounded border-slate-300 focus:ring-[#be123c]" onchange="updateCheckAllButtonState()">
+                            <span class="text-xs sm:text-sm font-semibold text-slate-700">รับทราบหมวด ${cat.number}</span>
+                        </label>
+                    </div>
+
+                    <!-- Accordion Body (Rules List) -->
+                    <div id="body-${cat.id}" class="${idx === 0 ? '' : 'hidden'} p-4 sm:p-5 border-t border-slate-200 bg-white">
+                        <ul class="space-y-2.5 text-xs sm:text-sm text-slate-700">
+                            ${cat.rules.map(rule => `
+                                <li class="flex items-start gap-2.5 p-2 rounded-lg hover:bg-slate-50">
+                                    <i class="fa-solid fa-shield-halved text-[#0a2540] mt-1 shrink-0 text-xs"></i>
+                                    <span class="leading-relaxed">${rule}</span>
+                                </li>
+                            `).join('')}
+                        </ul>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        window.toggleAccordion = function(catId) {
+            const body = document.getElementById(`body-${catId}`);
+            const icon = document.getElementById(`icon-${catId}`);
+            body.classList.toggle('hidden');
+            icon.classList.toggle('rotate-180');
+        };
+
+        window.toggleAllCategories = function() {
+            const checkboxes = document.querySelectorAll('.category-checkbox');
+            const allChecked = Array.from(checkboxes).every(cb => cb.checked);
+            checkboxes.forEach(cb => cb.checked = !allChecked);
+            updateCheckAllButtonState();
+        };
+
+        window.updateCheckAllButtonState = function() {
+            const checkboxes = document.querySelectorAll('.category-checkbox');
+            const allChecked = Array.from(checkboxes).every(cb => cb.checked);
+            const btn = document.getElementById('btn-check-all');
+            if (allChecked) {
+                btn.innerHTML = '<i class="fa-solid fa-circle-check"></i> <span>รับทราบครบทั้ง 6 หมวด (54 ข้อ) แล้ว</span>';
+                btn.className = 'text-xs sm:text-sm font-semibold text-white bg-emerald-600 hover:bg-emerald-700 px-3.5 py-2 rounded-xl shadow transition self-start sm:self-auto flex items-center gap-2 shrink-0';
+            } else {
+                btn.innerHTML = '<i class="fa-solid fa-check-double"></i> <span>ติ๊กรับทราบครบทั้ง 6 หมวด</span>';
+                btn.className = 'text-xs sm:text-sm font-semibold text-white bg-[#be123c] hover:bg-[#9f1239] px-3.5 py-2 rounded-xl shadow transition self-start sm:self-auto flex items-center gap-2 shrink-0';
+            }
+        };
+
+        // ==========================================
+        // FIREBASE SETUP & REALTIME SYNC
+        // ==========================================
+        let db = null;
+        let auth = null;
+        let currentUser = null;
+        let linkedAccountProfile = {
+            displayName: 'เจ้าหน้าที่ความปลอดภัย / ผู้ดูแลระบบ',
+            email: '',
+            photoURL: '',
+            uid: ''
+        };
+        let allRecords = [];
+        let filteredRecords = [];
+        const appId = typeof __app_id !== 'undefined' ? __app_id : 'cp-axtra-allnow-safety';
+
+        // Mock Data (แสดงตัวอย่างหากยังไม่มีข้อมูลจริงในฐานข้อมูล)
+        const mockSampleData = [
+            {
+                id: 'MAKRO-2026-001',
+                driverName: 'นายสมชาย รักปลอดภัย',
+                employeeId: 'DRV-1012',
+                companyName: 'บจก. ออลล์ นาว โลจิสติกส์',
+                licensePlate: '71-4589 / 71-4590 กทม.',
+                vehicleType: 'รถเทรลเลอร์ / หัวลาก-หางพ่วง',
+                phone: '089-456-7890',
+                acknowledgedRulesCount: 54,
+                timestamp: new Date(Date.now() - 86400000).toISOString(),
+                recordedByName: 'เจ้าหน้าที่ฝ่ายความปลอดภัย (ตัวอย่าง)',
+                recordedByEmail: 'safety.audit@allnowlogistics.com',
+                signatureData: createMockSignatureSVG('นายสมชาย รักปลอดภัย')
+            },
+            {
+                id: 'MAKRO-2026-002',
+                driverName: 'นายวิชัย ขับดีมีวินัย',
+                employeeId: 'DRV-1088',
+                companyName: 'บจก. สยามโคลด์เชน ทรานสปอร์ต',
+                licensePlate: '72-9988 นนทบุรี',
+                vehicleType: 'รถห้องเย็น (ควบคุมอุณหภูมิ)',
+                phone: '081-987-6543',
+                acknowledgedRulesCount: 54,
+                timestamp: new Date().toISOString(),
+                recordedByName: 'เจ้าหน้าที่ฝ่ายความปลอดภัย (ตัวอย่าง)',
+                recordedByEmail: 'safety.audit@allnowlogistics.com',
+                signatureData: createMockSignatureSVG('นายวิชัย ขับดีมีวินัย')
+            }
+        ];
+
+        function createMockSignatureSVG(name) {
+            const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="300" height="110" viewBox="0 0 300 110">
+                <path d="M 35 70 Q 65 25, 95 65 T 155 60 T 215 70 Q 240 75, 265 55" fill="none" stroke="#0a2540" stroke-width="3" stroke-linecap="round"/>
+                <text x="150" y="98" font-family="sans-serif" font-size="11" fill="#64748b" text-anchor="middle">(ลงนามอิเล็กทรอนิกส์: ${name})</text>
+            </svg>`;
+            return 'data:image/svg+xml;utf8,' + encodeURIComponent(svg);
+        }
+
+        function updateAccountUI() {
+            const name = linkedAccountProfile.displayName || 'ผู้ใช้งานระบบ';
+            const emailOrId = linkedAccountProfile.email || `UID: ${linkedAccountProfile.uid}`;
+            const avatarUrl = linkedAccountProfile.photoURL || `https://placehold.co/48x48/be123c/ffffff?text=${encodeURIComponent(name.charAt(0).toUpperCase())}`;
+
+            document.getElementById('user-display-name').textContent = name;
+            document.getElementById('user-email-uid').textContent = emailOrId;
+            document.getElementById('user-avatar').src = avatarUrl;
+
+            const badge = document.getElementById('user-badge');
+            const statusDot = document.getElementById('user-status-dot');
+            if (linkedAccountProfile.email && linkedAccountProfile.email.includes('@')) {
+                badge.textContent = 'เชื่อมโยงบัญชีแล้ว';
+                badge.className = 'bg-emerald-900/90 text-emerald-200 border border-emerald-500/60 px-2 py-0.5 rounded text-[10px]';
+                statusDot.className = 'w-2.5 h-2.5 rounded-full bg-emerald-400 border border-slate-900 absolute bottom-0 right-0';
+            } else {
+                badge.textContent = 'บัญชีเซสชันปัจจุบัน';
+                badge.className = 'bg-blue-900/90 text-blue-200 border border-blue-500/60 px-2 py-0.5 rounded text-[10px]';
+                statusDot.className = 'w-2.5 h-2.5 rounded-full bg-emerald-400 border border-slate-900 absolute bottom-0 right-0';
+            }
+
+            // Form banner
+            document.getElementById('form-recorder-name').textContent = name;
+            document.getElementById('form-recorder-email').textContent = emailOrId;
+
+            // Modal info
+            document.getElementById('modal-acc-avatar').src = avatarUrl;
+            document.getElementById('modal-acc-name').textContent = name;
+            document.getElementById('modal-acc-email').textContent = linkedAccountProfile.email || 'ยังไม่ได้ระบุอีเมล';
+            document.getElementById('modal-acc-uid').textContent = linkedAccountProfile.uid || '-';
+        }
+
+        async function loadUserCustomProfile(uid) {
+            if (!db || !uid) return;
+            try {
+                const profileDocRef = doc(db, 'artifacts', appId, 'users', uid, 'profile', 'info');
+                const snap = await getDoc(profileDocRef);
+                if (snap.exists()) {
+                    const data = snap.data();
+                    if (data.displayName) linkedAccountProfile.displayName = data.displayName;
+                    if (data.email) linkedAccountProfile.email = data.email;
+                    if (data.photoURL) linkedAccountProfile.photoURL = data.photoURL;
+                }
+            } catch (err) {
+                console.warn("Could not load custom profile:", err);
+            }
+            updateAccountUI();
+        }
+
+        async function initFirebase() {
+            try {
+                if (typeof __firebase_config !== 'undefined' && __firebase_config) {
+                    const firebaseConfig = JSON.parse(__firebase_config);
+                    const app = initializeApp(firebaseConfig);
+                    auth = getAuth(app);
+                    db = getFirestore(app);
+
+                    if (typeof __initial_auth_token !== 'undefined' && __initial_auth_token) {
+                        await signInWithCustomToken(auth, __initial_auth_token);
+                    } else {
+                        await signInAnonymously(auth);
+                    }
+
+                    onAuthStateChanged(auth, async (user) => {
+                        currentUser = user;
+                        if (user) {
+                            linkedAccountProfile.uid = user.uid;
+                            if (user.displayName) linkedAccountProfile.displayName = user.displayName;
+                            if (user.email) linkedAccountProfile.email = user.email;
+                            if (user.photoURL) linkedAccountProfile.photoURL = user.photoURL;
+
+                            await loadUserCustomProfile(user.uid);
+                            setupRealtimeListener();
+                        }
+                    });
+                } else {
+                    linkedAccountProfile.uid = 'LOCAL-' + Math.random().toString(36).substring(2, 8).toUpperCase();
+                    updateAccountUI();
+                    allRecords = [...mockSampleData];
+                    document.getElementById('history-loading').classList.add('hidden');
+                    filterRecords();
+                }
+            } catch (error) {
+                console.error("Firebase init error:", error);
+                linkedAccountProfile.uid = 'OFFLINE-SESSION';
+                updateAccountUI();
+                allRecords = [...mockSampleData];
+                document.getElementById('history-loading').classList.add('hidden');
+                filterRecords();
+            }
+        }
+
+        // Account Modal Controls
+        window.openAccountModal = function() {
+            document.getElementById('input-staff-name').value = linkedAccountProfile.displayName !== 'เจ้าหน้าที่ความปลอดภัย / ผู้ดูแลระบบ' ? linkedAccountProfile.displayName : '';
+            document.getElementById('input-staff-email').value = linkedAccountProfile.email || '';
+            document.getElementById('account-modal').classList.remove('hidden');
+        };
+
+        window.closeAccountModal = function() {
+            document.getElementById('account-modal').classList.add('hidden');
+        };
+
+        window.linkWithGoogle = async function() {
+            if (!auth) {
+                showToast('ไม่พร้อมใช้งาน', 'ระบบยืนยันตัวตนยังไม่ได้เชื่อมต่อ', 'warning');
+                return;
+            }
+            const provider = new GoogleAuthProvider();
+            try {
+                let result;
+                if (auth.currentUser && auth.currentUser.isAnonymous) {
+                    try {
+                        result = await linkWithPopup(auth.currentUser, provider);
+                    } catch (linkErr) {
+                        // หากบัญชี Google นี้เคยถูกใช้งานแล้ว ให้สลับมาเข้าสู่ระบบด้วยบัญชีนี้แทน
+                        result = await signInWithPopup(auth, provider);
+                    }
+                } else {
+                    result = await signInWithPopup(auth, provider);
+                }
+
+                const user = result.user;
+                linkedAccountProfile = {
+                    displayName: user.displayName || 'ผู้ใช้งาน Google',
+                    email: user.email || '',
+                    photoURL: user.photoURL || '',
+                    uid: user.uid
+                };
+
+                if (db) {
+                    const profileDocRef = doc(db, 'artifacts', appId, 'users', user.uid, 'profile', 'info');
+                    await setDoc(profileDocRef, linkedAccountProfile, { merge: true });
+                }
+
+                updateAccountUI();
+                closeAccountModal();
+                showToast('เชื่อมโยงบัญชีสำเร็จ', `เข้าสู่ระบบในชื่อ ${linkedAccountProfile.displayName}`, 'success');
+            } catch (error) {
+                console.error("Google link error:", error);
+                showToast('ไม่สามารถเชื่อมโยง Google ได้', 'กรุณากรอกชื่อและอีเมลเจ้าหน้าที่ด้านล่างเพื่อเชื่อมโยงบัญชีแทน', 'warning');
+            }
+        };
+
+        document.getElementById('manual-profile-form').addEventListener('submit', async (e) => {
+            e.preventDefault();
+            const staffName = document.getElementById('input-staff-name').value.trim();
+            const staffEmail = document.getElementById('input-staff-email').value.trim();
+
+            if (!staffName) return;
+
+            linkedAccountProfile.displayName = staffName;
+            linkedAccountProfile.email = staffEmail;
+
+            try {
+                if (auth && auth.currentUser) {
+                    await updateProfile(auth.currentUser, { displayName: staffName });
+                    if (db) {
+                        const profileDocRef = doc(db, 'artifacts', appId, 'users', auth.currentUser.uid, 'profile', 'info');
+                        await setDoc(profileDocRef, {
+                            displayName: staffName,
+                            email: staffEmail,
+                            uid: auth.currentUser.uid,
+                            updatedAt: new Date().toISOString()
+                        }, { merge: true });
+                    }
+                }
+                updateAccountUI();
+                closeAccountModal();
+                showToast('บันทึกบัญชีผู้บันทึกแล้ว', `เชื่อมโยงชื่อ "${staffName}" เรียบร้อย`, 'success');
+            } catch (err) {
+                console.error("Update manual profile error:", err);
+                updateAccountUI();
+                closeAccountModal();
+                showToast('อัปเดตข้อมูลแล้ว', `บันทึกชื่อ "${staffName}" สำหรับเซสชันนี้แล้ว`, 'success');
+            }
+        });
+
+        function setupRealtimeListener() {
+            if (!db || !currentUser) return;
+
+            const recordsRef = collection(db, 'artifacts', appId, 'public', 'data', 'cpaxtra_driver_acknowledgments');
+
+            onSnapshot(recordsRef, (snapshot) => {
+                const fetched = [];
+                snapshot.forEach((docSnap) => {
+                    fetched.push({ id: docSnap.id, ...docSnap.data() });
+                });
+
+                if (fetched.length === 0) {
+                    allRecords = [...mockSampleData];
+                } else {
+                    fetched.sort((a, b) => new Date(b.timestamp) - new Date(a.timestamp));
+                    allRecords = fetched;
+                }
+
+                document.getElementById('history-loading').classList.add('hidden');
+                filterRecords();
+            }, (error) => {
+                console.error("Firestore snapshot error:", error);
+                document.getElementById('history-loading').classList.add('hidden');
+                showToast('เกิดข้อผิดพลาด', 'ไม่สามารถดึงข้อมูลเรียลไทม์ได้ กรุณาลองใหม่', 'error');
+            });
+        }
+
+        // ==========================================
+        // SIGNATURE PAD LOGIC (CANVAS)
+        // ==========================================
+        const canvas = document.getElementById('signature-pad');
+        const ctx = canvas.getContext('2d');
+        const placeholder = document.getElementById('signature-placeholder');
+        let isDrawing = false;
+        let hasSignature = false;
+
+        function resizeCanvas() {
+            const container = document.getElementById('signature-container');
+            if (!container || container.offsetWidth === 0) return;
+            const ratio = Math.max(window.devicePixelRatio || 1, 1);
+            const tempImage = hasSignature ? canvas.toDataURL() : null;
+            
+            canvas.width = container.offsetWidth * ratio;
+            canvas.height = container.offsetHeight * ratio;
+            ctx.scale(ratio, ratio);
+            
+            ctx.strokeStyle = '#0a2540';
+            ctx.lineWidth = 2.5;
+            ctx.lineCap = 'round';
+            ctx.lineJoin = 'round';
+
+            if (tempImage) {
+                const img = new Image();
+                img.onload = () => ctx.drawImage(img, 0, 0, container.offsetWidth, container.offsetHeight);
+                img.src = tempImage;
+            }
+        }
+
+        window.addEventListener('resize', resizeCanvas);
+        setTimeout(resizeCanvas, 100);
+
+        function getCoordinates(e) {
+            const rect = canvas.getBoundingClientRect();
+            const clientX = e.touches ? e.touches[0].clientX : e.clientX;
+            const clientY = e.touches ? e.touches[0].clientY : e.clientY;
+            return {
+                x: clientX - rect.left,
+                y: clientY - rect.top
+            };
+        }
+
+        function startDraw(e) {
+            isDrawing = true;
+            hasSignature = true;
+            placeholder.classList.add('hidden');
+            const pos = getCoordinates(e);
+            ctx.beginPath();
+            ctx.moveTo(pos.x, pos.y);
+            if (e.cancelable) e.preventDefault();
+        }
+
+        function draw(e) {
+            if (!isDrawing) return;
+            const pos = getCoordinates(e);
+            ctx.lineTo(pos.x, pos.y);
+            ctx.stroke();
+            if (e.cancelable) e.preventDefault();
+        }
+
+        function endDraw() {
+            isDrawing = false;
+            ctx.closePath();
+        }
+
+        canvas.addEventListener('mousedown', startDraw);
+        canvas.addEventListener('mousemove', draw);
+        window.addEventListener('mouseup', endDraw);
+
+        canvas.addEventListener('touchstart', startDraw, { passive: false });
+        canvas.addEventListener('touchmove', draw, { passive: false });
+        window.addEventListener('touchend', endDraw);
+
+        window.clearSignature = function() {
+            const container = document.getElementById('signature-container');
+            ctx.clearRect(0, 0, container.offsetWidth, container.offsetHeight);
+            hasSignature = false;
+            placeholder.classList.remove('hidden');
+        };
+
+        // ==========================================
+        // FORM SUBMISSION
+        // ==========================================
+        document.getElementById('acknowledgment-form').addEventListener('submit', async (e) => {
+            e.preventDefault();
+
+            const checkboxes = document.querySelectorAll('.category-checkbox');
+            const allChecked = Array.from(checkboxes).every(cb => cb.checked);
+            if (!allChecked) {
+                showToast('กรุณายืนยันให้ครบทุกหมวด', 'กรุณาติ๊กรับทราบกฎระเบียบให้ครบทั้ง 6 หมวด (54 ข้อ) ก่อนลงนาม', 'warning');
+                document.getElementById('categories-container').scrollIntoView({ behavior: 'smooth', block: 'center' });
+                return;
+            }
+
+            if (!hasSignature) {
+                showToast('ยังไม่ได้ลงลายมือชื่อ', 'กรุณาเซ็นชื่อในกรอบลายมือชื่อด้านล่างก่อนบันทึกข้อมูล', 'warning');
+                document.getElementById('signature-container').scrollIntoView({ behavior: 'smooth', block: 'center' });
+                return;
+            }
+
+            const btnSubmit = document.getElementById('btn-submit');
+            const originalBtnHtml = btnSubmit.innerHTML;
+            btnSubmit.disabled = true;
+            btnSubmit.innerHTML = '<i class="fa-solid fa-circle-notch fa-spin"></i> <span>กำลังบันทึกข้อมูลเข้าระบบ...</span>';
+
+            const newRecord = {
+                driverName: document.getElementById('driverName').value.trim(),
+                employeeId: document.getElementById('employeeId').value.trim().toUpperCase(),
+                companyName: document.getElementById('companyName').value.trim(),
+                licensePlate: document.getElementById('licensePlate').value.trim(),
+                vehicleType: document.getElementById('vehicleType').value,
+                phone: document.getElementById('phone').value.trim(),
+                acknowledgedRulesCount: 54,
+                timestamp: new Date().toISOString(),
+                signatureData: canvas.toDataURL('image/png'),
+                submittedByUid: currentUser ? currentUser.uid : linkedAccountProfile.uid,
+                recordedByName: linkedAccountProfile.displayName,
+                recordedByEmail: linkedAccountProfile.email || `UID: ${linkedAccountProfile.uid}`
+            };
+
+            try {
+                if (db && currentUser) {
+                    const recordsRef = collection(db, 'artifacts', appId, 'public', 'data', 'cpaxtra_driver_acknowledgments');
+                    await addDoc(recordsRef, newRecord);
+                } else {
+                    newRecord.id = 'MAKRO-' + Date.now();
+                    allRecords.unshift(newRecord);
+                    filterRecords();
+                }
+
+                document.getElementById('acknowledgment-form').reset();
+                clearSignature();
+                updateCheckAllButtonState();
+
+                showToast('ลงนามรับทราบสำเร็จ!', `บันทึกข้อมูลของ ${newRecord.driverName} ครบ 54 ข้อเรียบร้อยแล้ว`, 'success');
+                
+                setTimeout(() => {
+                    switchTab('history');
+                }, 1200);
+
+            } catch (error) {
+                console.error("Save error:", error);
+                showToast('เกิดข้อผิดพลาด', 'ไม่สามารถบันทึกข้อมูลได้ กรุณาลองใหม่อีกครั้ง', 'error');
+            } finally {
+                btnSubmit.disabled = false;
+                btnSubmit.innerHTML = originalBtnHtml;
+            }
+        });
+
+        // ==========================================
+        // TAB NAVIGATION
+        // ==========================================
+        window.switchTab = function(tabName) {
+            const viewForm = document.getElementById('view-form');
+            const viewHistory = document.getElementById('view-history');
+            const btnForm = document.getElementById('tab-btn-form');
+            const btnHistory = document.getElementById('tab-btn-history');
+
+            if (tabName === 'form') {
+                viewForm.classList.remove('hidden');
+                viewHistory.classList.add('hidden');
+                
+                btnForm.className = 'flex-1 lg:flex-none px-4 py-2.5 rounded-lg text-xs sm:text-sm font-semibold transition-all duration-200 flex items-center justify-center gap-2 bg-[#be123c] text-white shadow-md';
+                btnHistory.className = 'flex-1 lg:flex-none px-4 py-2.5 rounded-lg text-xs sm:text-sm font-semibold transition-all duration-200 flex items-center justify-center gap-2 text-slate-300 hover:text-white';
+                
+                setTimeout(resizeCanvas, 50);
+            } else {
+                viewForm.classList.add('hidden');
+                viewHistory.classList.remove('hidden');
+                
+                btnHistory.className = 'flex-1 lg:flex-none px-4 py-2.5 rounded-lg text-xs sm:text-sm font-semibold transition-all duration-200 flex items-center justify-center gap-2 bg-[#be123c] text-white shadow-md';
+                btnForm.className = 'flex-1 lg:flex-none px-4 py-2.5 rounded-lg text-xs sm:text-sm font-semibold transition-all duration-200 flex items-center justify-center gap-2 text-slate-300 hover:text-white';
+                
+                filterRecords();
+            }
+        };
+
+        // ==========================================
+        // HISTORY FILTERING & AUDIT LOG RENDERING
+        // ==========================================
+        function formatThaiDateTime(isoString) {
+            const date = new Date(isoString);
+            return date.toLocaleString('th-TH', {
+                year: 'numeric',
+                month: 'short',
+                day: 'numeric',
+                hour: '2-digit',
+                minute: '2-digit'
+            }) + ' น.';
+        }
+
+        function isToday(isoString) {
+            const d = new Date(isoString);
+            const today = new Date();
+            return d.getDate() === today.getDate() &&
+                   d.getMonth() === today.getMonth() &&
+                   d.getFullYear() === today.getFullYear();
+        }
+
+        function getLocalDateString(isoString) {
+            const d = new Date(isoString);
+            return d.getFullYear() + '-' + 
+                   String(d.getMonth() + 1).padStart(2, '0') + '-' + 
+                   String(d.getDate()).padStart(2, '0');
+        }
+
+        window.filterRecords = function() {
+            const searchTerm = document.getElementById('search-input').value.toLowerCase().trim();
+            const dateFrom = document.getElementById('date-from').value; // YYYY-MM-DD
+            const dateTo = document.getElementById('date-to').value;     // YYYY-MM-DD
+
+            // Update Dashboard Stats
+            document.getElementById('stat-total').innerHTML = `${allRecords.length} <span class="text-xs font-normal text-slate-500">คน</span>`;
+            
+            const todayCount = allRecords.filter(r => isToday(r.timestamp)).length;
+            document.getElementById('stat-today').innerHTML = `${todayCount} <span class="text-xs font-normal text-slate-500">คน</span>`;
+
+            const uniqueCompanies = new Set(allRecords.map(r => (r.companyName || '').trim().toLowerCase()).filter(Boolean));
+            document.getElementById('stat-companies').innerHTML = `${uniqueCompanies.size} <span class="text-xs font-normal text-slate-500">บริษัท</span>`;
+
+            // Filter Records
+            filteredRecords = allRecords.filter(record => {
+                const matchText = 
+                    (record.driverName || '').toLowerCase().includes(searchTerm) ||
+                    (record.employeeId || '').toLowerCase().includes(searchTerm) ||
+                    (record.companyName || '').toLowerCase().includes(searchTerm) ||
+                    (record.licensePlate || '').toLowerCase().includes(searchTerm) ||
+                    (record.vehicleType || '').toLowerCase().includes(searchTerm) ||
+                    (record.recordedByName || '').toLowerCase().includes(searchTerm) ||
+                    (record.recordedByEmail || '').toLowerCase().includes(searchTerm);
+
+                const recDateStr = getLocalDateString(record.timestamp);
+                let matchFrom = true;
+                let matchTo = true;
+
+                if (dateFrom) {
+                    matchFrom = (recDateStr >= dateFrom);
+                }
+                if (dateTo) {
+                    matchTo = (recDateStr <= dateTo);
+                }
+
+                return matchText && matchFrom && matchTo;
+            });
+
+            renderHistoryList();
+        };
+
+        window.resetFilters = function() {
+            document.getElementById('search-input').value = '';
+            document.getElementById('date-from').value = '';
+            document.getElementById('date-to').value = '';
+            filterRecords();
+        };
+
+        function renderHistoryList() {
+            const tbody = document.getElementById('history-table-body');
+            const mobileList = document.getElementById('history-mobile-list');
+            const emptyState = document.getElementById('history-empty');
+            const desktopWrapper = document.getElementById('desktop-table-wrapper');
+            const countBadge = document.getElementById('filter-count');
+
+            countBadge.textContent = `พบ ${filteredRecords.length} รายการ`;
+
+            if (filteredRecords.length === 0) {
+                tbody.innerHTML = '';
+                mobileList.innerHTML = '';
+                emptyState.classList.remove('hidden');
+                desktopWrapper.classList.add('hidden');
+                return;
+            }
+
+            emptyState.classList.add('hidden');
+            desktopWrapper.classList.remove('hidden');
+
+            // Desktop Table Rows
+            tbody.innerHTML = filteredRecords.map((rec) => `
+                <tr class="hover:bg-blue-50/40 transition">
+                    <td class="py-3.5 px-4 text-slate-600 whitespace-nowrap text-xs">
+                        <i class="fa-regular fa-clock text-slate-400 mr-1"></i>${formatThaiDateTime(rec.timestamp)}
+                    </td>
+                    <td class="py-3.5 px-4 font-bold text-slate-800">${escapeHTML(rec.driverName)}</td>
+                    <td class="py-3.5 px-4 font-semibold text-[#0a2540] whitespace-nowrap text-xs">${escapeHTML(rec.employeeId)}</td>
+                    <td class="py-3.5 px-4 text-slate-700 text-xs font-medium">${escapeHTML(rec.companyName || '-')}</td>
+                    <td class="py-3.5 px-4 whitespace-nowrap">
+                        <span class="bg-slate-100 border border-slate-300 text-slate-800 px-2 py-0.5 rounded text-xs font-bold block w-fit">
+                            ${escapeHTML(rec.licensePlate)}
+                        </span>
+                        <span class="text-[11px] text-slate-500 mt-0.5 block">${escapeHTML(rec.vehicleType || '-')}</span>
+                    </td>
+                    <td class="py-3.5 px-4 text-xs">
+                        <p class="font-semibold text-slate-800 truncate max-w-[160px]">${escapeHTML(rec.recordedByName || 'ผู้ใช้งานระบบ')}</p>
+                        <p class="text-[11px] text-slate-500 font-mono truncate max-w-[160px]">${escapeHTML(rec.recordedByEmail || '-')}</p>
+                    </td>
+                    <td class="py-3.5 px-4 text-center whitespace-nowrap">
+                        <button onclick="openDetailModal('${rec.id}')" class="px-3 py-1.5 bg-[#0a2540] hover:bg-[#be123c] text-white text-xs font-semibold rounded-lg transition inline-flex items-center gap-1.5 shadow-sm">
+                            <i class="fa-solid fa-print"></i>
+                            <span>ดูหลักฐาน / พิมพ์ใบรับทราบ</span>
+                        </button>
+                    </td>
+                </tr>
+            `).join('');
+
+            // Mobile / Tablet Cards
+            mobileList.innerHTML = filteredRecords.map((rec) => `
+                <div class="p-4 space-y-2.5 hover:bg-slate-50 transition">
+                    <div class="flex items-start justify-between gap-2">
+                        <div>
+                            <div class="flex items-center gap-1.5 flex-wrap">
+                                <span class="text-xs font-bold text-[#0a2540] bg-blue-50 px-2 py-0.5 rounded border border-blue-200">${escapeHTML(rec.employeeId)}</span>
+                                <span class="text-[11px] font-semibold bg-emerald-100 text-emerald-800 px-2 py-0.5 rounded-full">รับทราบครบ 54 ข้อ</span>
+                            </div>
+                            <h4 class="font-bold text-slate-900 text-base mt-1">${escapeHTML(rec.driverName)}</h4>
+                        </div>
+                        <span class="bg-slate-100 border border-slate-300 text-slate-800 px-2.5 py-1 rounded-lg text-xs font-bold shrink-0">
+                            ${escapeHTML(rec.licensePlate)}
+                        </span>
+                    </div>
+                    <div class="text-xs text-slate-600 space-y-1">
+                        <p><i class="fa-solid fa-building text-slate-400 mr-1.5 w-3.5"></i>${escapeHTML(rec.companyName || '-')}</p>
+                        <p><i class="fa-solid fa-truck-moving text-slate-400 mr-1.5 w-3.5"></i>${escapeHTML(rec.vehicleType || '-')}</p>
+                        <p><i class="fa-solid fa-user-check text-blue-600 mr-1.5 w-3.5"></i>บันทึกโดย: <strong class="text-slate-800">${escapeHTML(rec.recordedByName || 'ผู้ใช้งานระบบ')}</strong></p>
+                    </div>
+                    <div class="flex items-center justify-between pt-2.5 border-t border-slate-100 gap-2">
+                        <span class="text-[11px] text-slate-500"><i class="fa-regular fa-clock mr-1"></i>${formatThaiDateTime(rec.timestamp)}</span>
+                        <button onclick="openDetailModal('${rec.id}')" class="px-3 py-1.5 bg-[#0a2540] hover:bg-[#be123c] text-white text-xs font-semibold rounded-lg flex items-center gap-1.5 transition shrink-0">
+                            <i class="fa-solid fa-print"></i>
+                            <span>ดูหลักฐาน / พิมพ์</span>
+                        </button>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        // ==========================================
+        // MODAL & PRINT / EXPORT CSV
+        // ==========================================
+        window.openDetailModal = function(recordId) {
+            const record = allRecords.find(r => r.id === recordId);
+            if (!record) return;
+
+            document.getElementById('modal-timestamp').textContent = formatThaiDateTime(record.timestamp);
+            document.getElementById('modal-refid').textContent = record.id.slice(0, 12).toUpperCase();
+            document.getElementById('modal-name').textContent = record.driverName;
+            document.getElementById('modal-sign-name').textContent = record.driverName;
+            document.getElementById('modal-empid').textContent = record.employeeId;
+            document.getElementById('modal-company').textContent = record.companyName || '-';
+            document.getElementById('modal-plate').textContent = record.licensePlate;
+            document.getElementById('modal-vehicletype').textContent = record.vehicleType || '-';
+            document.getElementById('modal-phone').textContent = record.phone || '-';
+            document.getElementById('modal-recorder').textContent = `${record.recordedByName || 'ผู้ใช้งานระบบ'} (${record.recordedByEmail || '-'})`;
+            document.getElementById('modal-signature-img').src = record.signatureData;
+
+            document.getElementById('detail-modal').classList.remove('hidden');
+        };
+
+        window.closeDetailModal = function() {
+            document.getElementById('detail-modal').classList.add('hidden');
+        };
+
+        // Export CSV with UTF-8 BOM
+        window.exportToCSV = function() {
+            if (filteredRecords.length === 0) {
+                showToast('ไม่มีข้อมูล', 'ไม่มีรายการข้อมูลสำหรับส่งออกไฟล์ CSV', 'warning');
+                return;
+            }
+
+            const headers = [
+                'ลำดับ',
+                'วัน-เวลาที่ลงนาม',
+                'ชื่อ-นามสกุล พขร.',
+                'รหัสพนักงาน / เลขบัตรประชาชน',
+                'บริษัทผู้ประกอบการขนส่ง / สังกัด',
+                'ทะเบียนรถ',
+                'ประเภทรถ',
+                'เบอร์โทรศัพท์ติดต่อ',
+                'บัญชีผู้บันทึก',
+                'อีเมล / รหัสอ้างอิงผู้บันทึก',
+                'สถานะการรับทราบกฎระเบียบ'
+            ];
+            
+            const rows = filteredRecords.map((rec, index) => [
+                index + 1,
+                `"${formatThaiDateTime(rec.timestamp)}"`,
+                `"${rec.driverName}"`,
+                `"${rec.employeeId}"`,
+                `"${rec.companyName || '-'}"`,
+                `"${rec.licensePlate}"`,
+                `"${rec.vehicleType || '-'}"`,
+                `"${rec.phone || '-'}"`,
+                `"${rec.recordedByName || 'ผู้ใช้งานระบบ'}"`,
+                `"${rec.recordedByEmail || '-'}"`,
+                '"รับทราบครบทั้ง 6 หมวด 54 ข้อ และลงนามแล้ว"'
+            ]);
+
+            const csvContent = '\uFEFF' + [headers.join(','), ...rows.map(e => e.join(','))].join('\n');
+            const blob = new Blob([csvContent], { type: 'text/csv;charset=utf-8;' });
+            const url = URL.createObjectURL(blob);
+            
+            const link = document.createElement('a');
+            const dateStr = new Date().toISOString().slice(0, 10);
+            link.setAttribute('href', url);
+            link.setAttribute('download', `รายงานรับทราบกฎระเบียบ_CPAXTRA_ALLNOW_${dateStr}.csv`);
+            document.body.appendChild(link);
+            link.click();
+            document.body.removeChild(link);
+
+            showToast('ส่งออกไฟล์สำเร็จ', 'ดาวน์โหลดไฟล์รายงาน CSV สำหรับ Excel เรียบร้อยแล้ว', 'success');
+        };
+
+        // Helper: Toast Notification
+        let toastTimeout;
+        window.showToast = function(title, message, type = 'success') {
+            const toastBox = document.getElementById('toast-box');
+            const toastIcon = document.getElementById('toast-icon');
+            document.getElementById('toast-title').textContent = title;
+            document.getElementById('toast-message').textContent = message;
+
+            if (type === 'success') {
+                toastIcon.className = 'fa-solid fa-circle-check text-emerald-400 text-xl';
+            } else if (type === 'warning') {
+                toastIcon.className = 'fa-solid fa-triangle-exclamation text-amber-400 text-xl';
+            } else {
+                toastIcon.className = 'fa-solid fa-circle-xmark text-rose-400 text-xl';
+            }
+
+            toastBox.classList.remove('translate-y-24', 'opacity-0');
+            clearTimeout(toastTimeout);
+            toastTimeout = setTimeout(() => {
+                toastBox.classList.add('translate-y-24', 'opacity-0');
+            }, 3500);
+        };
+
+        // Helper: Escape HTML
+        function escapeHTML(str) {
+            if (!str) return '';
+            return String(str).replace(/[&<>'"]/g, tag => ({
+                '&': '&amp;',
+                '<': '&lt;',
+                '>': '&gt;',
+                "'": '&#39;',
+                '"': '&quot;'
+            }[tag]));
+        }
+
+        // Initialize UI & Firebase
+        renderCategories();
+        initFirebase();
+    </script>
+</body>
+</html>
